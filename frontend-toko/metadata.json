@@ -1,0 +1,6 @@
+{
+  "name": "Diginala — Toko Produk Digital",
+  "description": "Temukan ebook, template desain, software, dan kursus digital pilihan di Diginala dengan akses instan dan pembayaran aman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
